@@ -33,10 +33,10 @@
 
 ## 三、用 CoreGold 搭建“编程卡 + 算力测试卡”双卡隔离（完整步骤）
 
-通过 **CoreGold 虚拟卡**（[https://coregold.io](https://coregold.io)，邀请码 **`EIUFKVE`**）可以把主力工具和按小时测试算力彻底分开，流程约 5 分钟：
+通过 **CoreGold 虚拟卡**（[https://app.coregold.io/signup?invite_code=ADvlj9b)，邀请码 **` ADvlj9b`**）可以把主力工具和按小时测试算力彻底分开，流程约 5 分钟：
 
 ### 第一步：注册账号与母钱包一次性入金
-1. 打开 [https://coregold.io](https://coregold.io)（注册填入邀请码 **`EIUFKVE`**），用团队研发或个人常用邮箱完成验证并登录。
+1. 打开 [ https://app.coregold.io/signup?invite_code=ADvlj9b)（注册填入邀请码 **` ADvlj9b`**），用团队研发或个人常用邮箱完成验证并登录。
 2. 点击左侧 **「我的钱包」→「充值」**，先一次性充入本月总预算（比如编程会员 `$25` + 云 GPU 测试 `$25` = `50` 美元），复制屏幕上的 **`T`** 开头收款地址。
 3. 打开 **OKX** 或 **币安**（首次 C2C 买 U 的新手注意提前一天买，避开 24 小时 T+1 提币保护期）→ **「资产」→「提币」→ USDT →「链上提币」**：
    * 核对地址**首尾各 4 位字符**；
